@@ -71,3 +71,58 @@ export interface SalesData {
   newOrganizations: number;
   newStudents: number;
 }
+
+export interface CourseAnalytics {
+  course: Course;
+  enrolledStudents: number;
+  activeStudents: number;
+  inactiveStudents: number;
+  avgCompletion: number;
+  activityRate: number;
+  quizzes: {
+    total: number;
+    completed: number;
+  };
+  codingExercises: {
+    total: number;
+    completed: number;
+  };
+  capstoneProjects: {
+    total: number;
+    completed: number;
+  };
+}
+
+export interface CompletionDistribution {
+  range: string;
+  count: number;
+}
+
+export interface CourseEnrollmentStat {
+  courseName: string;
+  enrolled: number;
+}
+
+export interface UserAnalytics {
+  totalUsers: number;
+  activeUsers: number;
+  inactiveUsers: number;
+  activityRate: number;
+  avgCompletion: number;
+  activityStatus: {
+    active: number;
+    inactive: number;
+  };
+  completionDistribution: CompletionDistribution[];
+  courseEnrollment: CourseEnrollmentStat[];
+}
+
+export interface SalesOverview {
+  totalRevenue: number;
+  avgMonthlyRevenue: number;
+  newOrganizations: number;
+  newStudents: number;
+  avgAcquisitionCost: number;
+  monthlyRunRate: number;
+  targetAchievement: number;
+}
