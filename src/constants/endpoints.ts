@@ -33,4 +33,19 @@ export const SUPERADMIN_ANALYTICS = {
     GET_ALL: '/api/superadmin/trainingmug/user-analytics/getAll',
     GET_BY_ID: (id: number | string) => `/api/superadmin/trainingmug/user-analytics/get/${id}`,
   },
+  QUIZ: {
+    GET_ANALYTICS: '/api/superadmin/quiz/analytics',
+    GET_STUDENTS: '/api/superadmin/quiz/students',
+    EXPORT_CSV: '/api/superadmin/export-csv',
+  },
+  CODING: {
+    GET_ANALYTICS: '/api/superadmin/coding/analytics',
+    GET_STUDENTS: '/api/superadmin/coding/students',
+    EXPORT_CSV: '/api/superadmin/coding/export-csv',
+  },
+  CAPSTONE: {
+    GET_ANALYTICS: '/api/superadmin/capstone/analytics',
+    GET_STUDENTS: '/api/superadmin/capstone/students',
+    EXPORT_CSV: '/api/superadmin/capstone/export-csv',
+  },
 };

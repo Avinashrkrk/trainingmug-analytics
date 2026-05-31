@@ -231,3 +231,69 @@ export interface DashboardAnalytics {
   recentBatchesDTOS: RecentBatchDTO[];
   studentsPerMonthCount: StudentsPerMonthCount;
 }
+
+export interface QuizAnalytics {
+  quizId: number;
+  quizName: string;
+  completedStudents: string;
+  completedCount: number;
+  pendingStudents: string;
+  pendingCount: number;
+  totalEnrolledStudents: number;
+}
+
+export interface QuizStudent {
+  id: number;
+  name: string;
+  email: string;
+  completed: boolean;
+  score: number;
+  leaderBoardRank: number | null;
+  noOfAttempts: number;
+  passed: boolean;
+}
+
+export type ExerciseType = 'CODING' | 'HTML';
+
+export interface CodingAnalytics {
+  exerciseId: number;
+  exerciseName: string;
+  exerciseType: ExerciseType;
+  completedStudents: string;
+  completedCount: number;
+  pendingStudents: string;
+  pendingCount: number;
+  totalEnrolledStudents: number;
+}
+
+export interface CodingStudent {
+  id: number;
+  name: string;
+  email: string;
+  completed: boolean;
+  score: number;
+  leaderBoardRank: number | null;
+  noOfAttempts: number;
+  passed: boolean;
+}
+
+export interface CapstoneAnalytics {
+  capstoneId: number;
+  capstoneName: string;
+  completedStudents: string;
+  completedCount: number;
+  pendingStudents: string;
+  pendingCount: number;
+  totalEnrolledStudents: number;
+}
+
+export interface CapstoneStudent {
+  id: number;
+  name: string;
+  email: string;
+  completed: boolean;
+  score: number;
+  leaderBoardRank: number | null;
+  noOfAttempts: number;
+  passed: boolean;
+}

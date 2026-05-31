@@ -1,7 +1,3 @@
-/**
- * Batches API Hooks
- */
-
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 
 import { batchesApi, type CreateBatchDto, type UpdateBatchDto } from '@/services/api/batches';
